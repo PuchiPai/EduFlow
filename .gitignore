@@ -1,0 +1,18 @@
+.venv/
+.local/
+.idea/
+desktop.ini
+~$*
+Задание по БД 2.docx
+.env
+.env.*
+!.env.example
+.parse.local
+.parse.project
+pgpass.conf
+*.pem
+*.key
+*.log
+node_modules/
+__pycache__/
+*.py[cod]

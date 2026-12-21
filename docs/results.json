@@ -1,0 +1,362 @@
+{
+  "overdue": {
+    "postgres": [
+      {
+        "student_id": 15,
+        "student_name": "Sofia Popov",
+        "missing_count": 4
+      },
+      {
+        "student_id": 16,
+        "student_name": "Maxim Popov",
+        "missing_count": 4
+      },
+      {
+        "student_id": 2,
+        "student_name": "Alex Kuznetsov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 3,
+        "student_name": "Sofia Kuznetsov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 4,
+        "student_name": "Maxim Kuznetsov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 5,
+        "student_name": "Alina Kuznetsov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 6,
+        "student_name": "Nikita Kuznetsov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 7,
+        "student_name": "Daria Orlov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 8,
+        "student_name": "Alex Orlov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 9,
+        "student_name": "Sofia Orlov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 10,
+        "student_name": "Maxim Orlov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 11,
+        "student_name": "Alina Orlov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 12,
+        "student_name": "Nikita Orlov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 13,
+        "student_name": "Daria Popov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 14,
+        "student_name": "Alex Popov",
+        "missing_count": 3
+      }
+    ],
+    "back4app": [
+      {
+        "student_id": 15,
+        "student_name": "Sofia Popov",
+        "missing_count": 4
+      },
+      {
+        "student_id": 16,
+        "student_name": "Maxim Popov",
+        "missing_count": 4
+      },
+      {
+        "student_id": 2,
+        "student_name": "Alex Kuznetsov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 3,
+        "student_name": "Sofia Kuznetsov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 4,
+        "student_name": "Maxim Kuznetsov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 5,
+        "student_name": "Alina Kuznetsov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 6,
+        "student_name": "Nikita Kuznetsov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 7,
+        "student_name": "Daria Orlov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 8,
+        "student_name": "Alex Orlov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 9,
+        "student_name": "Sofia Orlov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 10,
+        "student_name": "Maxim Orlov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 11,
+        "student_name": "Alina Orlov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 12,
+        "student_name": "Nikita Orlov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 13,
+        "student_name": "Daria Popov",
+        "missing_count": 3
+      },
+      {
+        "student_id": 14,
+        "student_name": "Alex Popov",
+        "missing_count": 3
+      }
+    ]
+  },
+  "progress": {
+    "postgres": [
+      {
+        "module_id": 1,
+        "module_title": "Relational model",
+        "lesson_count": 3,
+        "completed_count": 2,
+        "percent": 66
+      },
+      {
+        "module_id": 101,
+        "module_title": "Joins and aggregation",
+        "lesson_count": 3,
+        "completed_count": 1,
+        "percent": 46
+      },
+      {
+        "module_id": 102,
+        "module_title": "Transactions and indexing",
+        "lesson_count": 3,
+        "completed_count": 0,
+        "percent": 0
+      }
+    ],
+    "back4app": [
+      {
+        "module_id": 1,
+        "module_title": "Relational model",
+        "lesson_count": 3,
+        "completed_count": 2,
+        "percent": 66
+      },
+      {
+        "module_id": 101,
+        "module_title": "Joins and aggregation",
+        "lesson_count": 3,
+        "completed_count": 1,
+        "percent": 46
+      },
+      {
+        "module_id": 102,
+        "module_title": "Transactions and indexing",
+        "lesson_count": 3,
+        "completed_count": 0,
+        "percent": 0
+      }
+    ]
+  },
+  "queue": {
+    "postgres": [
+      {
+        "submission_id": 5,
+        "student_id": 5,
+        "student_name": "Alina Kuznetsov",
+        "assignment_id": 1,
+        "assignment_title": "Design a schema",
+        "attempt": 1,
+        "submitted_at": "2026-02-04T18:00:00.000Z"
+      },
+      {
+        "submission_id": 10,
+        "student_id": 10,
+        "student_name": "Maxim Orlov",
+        "assignment_id": 1,
+        "assignment_title": "Design a schema",
+        "attempt": 1,
+        "submitted_at": "2026-02-04T18:00:00.000Z"
+      },
+      {
+        "submission_id": 164,
+        "student_id": 4,
+        "student_name": "Maxim Kuznetsov",
+        "assignment_id": 1,
+        "assignment_title": "Design a schema",
+        "attempt": 2,
+        "submitted_at": "2026-02-05T22:00:00.000Z"
+      },
+      {
+        "submission_id": 242,
+        "student_id": 1,
+        "student_name": "Daria Kuznetsov",
+        "assignment_id": 2,
+        "assignment_title": "Normalize to 3NF",
+        "attempt": 1,
+        "submitted_at": "2026-02-06T14:00:00.000Z"
+      },
+      {
+        "submission_id": 243,
+        "student_id": 1,
+        "student_name": "Daria Kuznetsov",
+        "assignment_id": 3,
+        "assignment_title": "Write three joins",
+        "attempt": 1,
+        "submitted_at": "2026-02-07T14:00:00.000Z"
+      },
+      {
+        "submission_id": 244,
+        "student_id": 1,
+        "student_name": "Daria Kuznetsov",
+        "assignment_id": 4,
+        "assignment_title": "Aggregate enrollment",
+        "attempt": 1,
+        "submitted_at": "2026-02-08T14:00:00.000Z"
+      }
+    ],
+    "back4app": [
+      {
+        "submission_id": 5,
+        "student_id": 5,
+        "student_name": "Alina Kuznetsov",
+        "assignment_id": 1,
+        "assignment_title": "Design a schema",
+        "attempt": 1,
+        "submitted_at": "2026-02-04T18:00:00.000Z"
+      },
+      {
+        "submission_id": 10,
+        "student_id": 10,
+        "student_name": "Maxim Orlov",
+        "assignment_id": 1,
+        "assignment_title": "Design a schema",
+        "attempt": 1,
+        "submitted_at": "2026-02-04T18:00:00.000Z"
+      },
+      {
+        "submission_id": 164,
+        "student_id": 4,
+        "student_name": "Maxim Kuznetsov",
+        "assignment_id": 1,
+        "assignment_title": "Design a schema",
+        "attempt": 2,
+        "submitted_at": "2026-02-05T22:00:00.000Z"
+      },
+      {
+        "submission_id": 242,
+        "student_id": 1,
+        "student_name": "Daria Kuznetsov",
+        "assignment_id": 2,
+        "assignment_title": "Normalize to 3NF",
+        "attempt": 1,
+        "submitted_at": "2026-02-06T14:00:00.000Z"
+      },
+      {
+        "submission_id": 243,
+        "student_id": 1,
+        "student_name": "Daria Kuznetsov",
+        "assignment_id": 3,
+        "assignment_title": "Write three joins",
+        "attempt": 1,
+        "submitted_at": "2026-02-07T14:00:00.000Z"
+      },
+      {
+        "submission_id": 244,
+        "student_id": 1,
+        "student_name": "Daria Kuznetsov",
+        "assignment_id": 4,
+        "assignment_title": "Aggregate enrollment",
+        "attempt": 1,
+        "submitted_at": "2026-02-08T14:00:00.000Z"
+      }
+    ]
+  },
+  "history": {
+    "postgres": [
+      {
+        "submission_id": 1,
+        "attempt": 1,
+        "submitted_at": "2026-02-04T18:00:00.000Z",
+        "reviewed_at": "2026-02-04T22:00:00.000Z",
+        "decision": "revise",
+        "score": null,
+        "feedback": "Explain the assumptions and correct the edge case."
+      },
+      {
+        "submission_id": 161,
+        "attempt": 2,
+        "submitted_at": "2026-02-05T22:00:00.000Z",
+        "reviewed_at": "2026-02-06T00:00:00.000Z",
+        "decision": "accepted",
+        "score": 97,
+        "feedback": "The revision resolves the earlier comments."
+      }
+    ],
+    "back4app": [
+      {
+        "submission_id": 1,
+        "attempt": 1,
+        "submitted_at": "2026-02-04T18:00:00.000Z",
+        "reviewed_at": "2026-02-04T22:00:00.000Z",
+        "decision": "revise",
+        "score": null,
+        "feedback": "Explain the assumptions and correct the edge case."
+      },
+      {
+        "submission_id": 161,
+        "attempt": 2,
+        "submitted_at": "2026-02-05T22:00:00.000Z",
+        "reviewed_at": "2026-02-06T00:00:00.000Z",
+        "decision": "accepted",
+        "score": 97,
+        "feedback": "The revision resolves the earlier comments."
+      }
+    ]
+  }
+}

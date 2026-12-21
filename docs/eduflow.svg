@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1872" height="1240" viewBox="0 0 1872 1240" role="img" aria-labelledby="title description">
+<title id="title">EduFlow — ER-диаграмма PostgreSQL</title><desc id="description">Десять таблиц, двенадцать внешних ключей. У каждой попытки может быть одна рецензия. Остальные связи — один ко многим.</desc>
+<rect width="1872" height="1240" fill="#f3f6fa"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="60" y="64" font-size="40" font-weight="700" fill="#112e48" text-anchor="start">EduFlow</text>
+<text x="253" y="63" font-size="30" font-weight="500" fill="#36516b" text-anchor="start">Связи таблиц PostgreSQL</text>
+<rect x="1118" y="45" width="15" height="15" rx="3" fill="#155481"/>
+<text x="1143" y="60" font-size="19" font-weight="600" fill="#155481" text-anchor="start">Структура курса</text>
+<rect x="1372" y="45" width="15" height="15" rx="3" fill="#086e65"/>
+<text x="1397" y="60" font-size="19" font-weight="600" fill="#086e65" text-anchor="start">Обучение</text>
+<rect x="1551" y="45" width="15" height="15" rx="3" fill="#6b428a"/>
+<text x="1576" y="60" font-size="19" font-weight="600" fill="#6b428a" text-anchor="start">Задания и проверка</text>
+<path d="M60 94H1762" stroke="#bfd1de" stroke-width="2"/>
+<g id="instructor" transform="translate(60 130)"><rect width="352" height="162" rx="10" stroke="#c6d4e0" stroke-width="1.5" fill="#fff"/><path d="M0 10Q0 0 10 0H342Q352 0 352 10V50H0Z" fill="#155481"/>
+<text x="17" y="33" font-size="24" font-weight="650" fill="white" text-anchor="start">instructor</text>
+<text x="13" y="79" font-size="14" font-weight="700" fill="#155481" text-anchor="start">PK</text>
+<text x="60" y="79" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">id</text>
+<text x="337" y="79" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<rect x="1" y="88" width="350" height="32" fill="#f3f7fa"/>
+<text x="13" y="111" font-size="14" font-weight="700" fill="#155481" text-anchor="start"></text>
+<text x="60" y="111" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">name</text>
+<text x="337" y="111" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">text</text>
+<text x="13" y="143" font-size="14" font-weight="700" fill="#155481" text-anchor="start">U</text>
+<text x="60" y="143" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">email</text>
+<text x="337" y="143" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">text</text>
+</g>
+<g id="student" transform="translate(510 490)"><rect width="352" height="162" rx="10" stroke="#c6d4e0" stroke-width="1.5" fill="#fff"/><path d="M0 10Q0 0 10 0H342Q352 0 352 10V50H0Z" fill="#086e65"/>
+<text x="17" y="33" font-size="24" font-weight="650" fill="white" text-anchor="start">student</text>
+<text x="13" y="79" font-size="14" font-weight="700" fill="#086e65" text-anchor="start">PK</text>
+<text x="60" y="79" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">id</text>
+<text x="337" y="79" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<rect x="1" y="88" width="350" height="32" fill="#f3f7fa"/>
+<text x="13" y="111" font-size="14" font-weight="700" fill="#086e65" text-anchor="start"></text>
+<text x="60" y="111" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">name</text>
+<text x="337" y="111" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">text</text>
+<text x="13" y="143" font-size="14" font-weight="700" fill="#086e65" text-anchor="start">U</text>
+<text x="60" y="143" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">email</text>
+<text x="337" y="143" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">text</text>
+</g>
+<g id="course" transform="translate(510 130)"><rect width="352" height="162" rx="10" stroke="#c6d4e0" stroke-width="1.5" fill="#fff"/><path d="M0 10Q0 0 10 0H342Q352 0 352 10V50H0Z" fill="#155481"/>
+<text x="17" y="33" font-size="24" font-weight="650" fill="white" text-anchor="start">course</text>
+<text x="13" y="79" font-size="14" font-weight="700" fill="#155481" text-anchor="start">PK</text>
+<text x="60" y="79" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">id</text>
+<text x="337" y="79" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<rect x="1" y="88" width="350" height="32" fill="#f3f7fa"/>
+<text x="13" y="111" font-size="14" font-weight="700" fill="#155481" text-anchor="start">FK</text>
+<text x="60" y="111" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">instructor_id</text>
+<text x="337" y="111" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<text x="13" y="143" font-size="14" font-weight="700" fill="#155481" text-anchor="start"></text>
+<text x="60" y="143" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">title</text>
+<text x="337" y="143" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">text</text>
+</g>
+<g id="module" transform="translate(960 130)"><rect width="352" height="236" rx="10" stroke="#c6d4e0" stroke-width="1.5" fill="#fff"/><path d="M0 10Q0 0 10 0H342Q352 0 352 10V50H0Z" fill="#155481"/>
+<text x="17" y="33" font-size="24" font-weight="650" fill="white" text-anchor="start">module</text>
+<text x="13" y="79" font-size="14" font-weight="700" fill="#155481" text-anchor="start">PK</text>
+<text x="60" y="79" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">id</text>
+<text x="337" y="79" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<rect x="1" y="88" width="350" height="32" fill="#f3f7fa"/>
+<text x="13" y="111" font-size="14" font-weight="700" fill="#155481" text-anchor="start">FK</text>
+<text x="60" y="111" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">course_id</text>
+<text x="337" y="111" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<text x="13" y="143" font-size="14" font-weight="700" fill="#155481" text-anchor="start"></text>
+<text x="60" y="143" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">position</text>
+<text x="337" y="143" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<rect x="1" y="152" width="350" height="32" fill="#f3f7fa"/>
+<text x="13" y="175" font-size="14" font-weight="700" fill="#155481" text-anchor="start"></text>
+<text x="60" y="175" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">title</text>
+<text x="337" y="175" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">text</text>
+<path d="M14 194H338" stroke="#ccdae4"/>
+<text x="13" y="221" font-size="14" font-weight="700" fill="#155481" text-anchor="start">U</text>
+<text x="38" y="221" font-size="16" font-weight="500" fill="#155481" text-anchor="start">course_id, position</text>
+</g>
+<g id="lesson" transform="translate(1410 130)"><rect width="352" height="268" rx="10" stroke="#c6d4e0" stroke-width="1.5" fill="#fff"/><path d="M0 10Q0 0 10 0H342Q352 0 352 10V50H0Z" fill="#155481"/>
+<text x="17" y="33" font-size="24" font-weight="650" fill="white" text-anchor="start">lesson</text>
+<text x="13" y="79" font-size="14" font-weight="700" fill="#155481" text-anchor="start">PK</text>
+<text x="60" y="79" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">id</text>
+<text x="337" y="79" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<rect x="1" y="88" width="350" height="32" fill="#f3f7fa"/>
+<text x="13" y="111" font-size="14" font-weight="700" fill="#155481" text-anchor="start">FK</text>
+<text x="60" y="111" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">module_id</text>
+<text x="337" y="111" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<text x="13" y="143" font-size="14" font-weight="700" fill="#155481" text-anchor="start"></text>
+<text x="60" y="143" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">position</text>
+<text x="337" y="143" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<rect x="1" y="152" width="350" height="32" fill="#f3f7fa"/>
+<text x="13" y="175" font-size="14" font-weight="700" fill="#155481" text-anchor="start"></text>
+<text x="60" y="175" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">title</text>
+<text x="337" y="175" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">text</text>
+<text x="13" y="207" font-size="14" font-weight="700" fill="#155481" text-anchor="start"></text>
+<text x="60" y="207" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">kind</text>
+<text x="337" y="207" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">text</text>
+<path d="M14 226H338" stroke="#ccdae4"/>
+<text x="13" y="253" font-size="14" font-weight="700" fill="#155481" text-anchor="start">U</text>
+<text x="38" y="253" font-size="16" font-weight="500" fill="#155481" text-anchor="start">module_id, position</text>
+</g>
+<g id="assignment" transform="translate(1410 882)"><rect width="352" height="194" rx="10" stroke="#c6d4e0" stroke-width="1.5" fill="#fff"/><path d="M0 10Q0 0 10 0H342Q352 0 352 10V50H0Z" fill="#6b428a"/>
+<text x="17" y="33" font-size="24" font-weight="650" fill="white" text-anchor="start">assignment</text>
+<text x="13" y="79" font-size="14" font-weight="700" fill="#6b428a" text-anchor="start">PK</text>
+<text x="60" y="79" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">id</text>
+<text x="337" y="79" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<rect x="1" y="88" width="350" height="32" fill="#f3f7fa"/>
+<text x="13" y="111" font-size="14" font-weight="700" fill="#6b428a" text-anchor="start">FK</text>
+<text x="60" y="111" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">lesson_id</text>
+<text x="337" y="111" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<text x="13" y="143" font-size="14" font-weight="700" fill="#6b428a" text-anchor="start"></text>
+<text x="60" y="143" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">title</text>
+<text x="337" y="143" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">text</text>
+<rect x="1" y="152" width="350" height="32" fill="#f3f7fa"/>
+<text x="13" y="175" font-size="14" font-weight="700" fill="#6b428a" text-anchor="start"></text>
+<text x="60" y="175" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">due_at</text>
+<text x="337" y="175" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">timestamptz</text>
+</g>
+<g id="enrollment" transform="translate(960 490)"><rect width="352" height="236" rx="10" stroke="#c6d4e0" stroke-width="1.5" fill="#fff"/><path d="M0 10Q0 0 10 0H342Q352 0 352 10V50H0Z" fill="#086e65"/>
+<text x="17" y="33" font-size="24" font-weight="650" fill="white" text-anchor="start">enrollment</text>
+<text x="13" y="79" font-size="14" font-weight="700" fill="#086e65" text-anchor="start">PK</text>
+<text x="60" y="79" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">id</text>
+<text x="337" y="79" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<rect x="1" y="88" width="350" height="32" fill="#f3f7fa"/>
+<text x="13" y="111" font-size="14" font-weight="700" fill="#086e65" text-anchor="start">FK</text>
+<text x="60" y="111" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">course_id</text>
+<text x="337" y="111" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<text x="13" y="143" font-size="14" font-weight="700" fill="#086e65" text-anchor="start">FK</text>
+<text x="60" y="143" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">student_id</text>
+<text x="337" y="143" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<rect x="1" y="152" width="350" height="32" fill="#f3f7fa"/>
+<text x="13" y="175" font-size="14" font-weight="700" fill="#086e65" text-anchor="start"></text>
+<text x="60" y="175" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">enrolled_at</text>
+<text x="337" y="175" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">timestamptz</text>
+<path d="M14 194H338" stroke="#ccdae4"/>
+<text x="13" y="221" font-size="14" font-weight="700" fill="#086e65" text-anchor="start">U</text>
+<text x="38" y="221" font-size="16" font-weight="500" fill="#086e65" text-anchor="start">course_id, student_id</text>
+</g>
+<g id="submission" transform="translate(510 882)"><rect width="352" height="300" rx="10" stroke="#c6d4e0" stroke-width="1.5" fill="#fff"/><path d="M0 10Q0 0 10 0H342Q352 0 352 10V50H0Z" fill="#6b428a"/>
+<text x="17" y="33" font-size="24" font-weight="650" fill="white" text-anchor="start">submission</text>
+<text x="13" y="79" font-size="14" font-weight="700" fill="#6b428a" text-anchor="start">PK</text>
+<text x="60" y="79" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">id</text>
+<text x="337" y="79" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<rect x="1" y="88" width="350" height="32" fill="#f3f7fa"/>
+<text x="13" y="111" font-size="14" font-weight="700" fill="#6b428a" text-anchor="start">FK</text>
+<text x="60" y="111" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">enrollment_id</text>
+<text x="337" y="111" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<text x="13" y="143" font-size="14" font-weight="700" fill="#6b428a" text-anchor="start">FK</text>
+<text x="60" y="143" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">assignment_id</text>
+<text x="337" y="143" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<rect x="1" y="152" width="350" height="32" fill="#f3f7fa"/>
+<text x="13" y="175" font-size="14" font-weight="700" fill="#6b428a" text-anchor="start"></text>
+<text x="60" y="175" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">attempt</text>
+<text x="337" y="175" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<text x="13" y="207" font-size="14" font-weight="700" fill="#6b428a" text-anchor="start"></text>
+<text x="60" y="207" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">submitted_at</text>
+<text x="337" y="207" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">timestamptz</text>
+<rect x="1" y="216" width="350" height="32" fill="#f3f7fa"/>
+<text x="13" y="239" font-size="14" font-weight="700" fill="#6b428a" text-anchor="start"></text>
+<text x="60" y="239" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">answer</text>
+<text x="337" y="239" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">text</text>
+<path d="M14 258H338" stroke="#ccdae4"/>
+<text x="13" y="285" font-size="14" font-weight="700" fill="#6b428a" text-anchor="start">U</text>
+<text x="38" y="285" font-size="15" font-weight="500" fill="#6b428a" text-anchor="start">enrollment_id, assignment_id, attempt</text>
+</g>
+<g id="review" transform="translate(60 490)"><rect width="352" height="290" rx="10" stroke="#c6d4e0" stroke-width="1.5" fill="#fff"/><path d="M0 10Q0 0 10 0H342Q352 0 352 10V50H0Z" fill="#6b428a"/>
+<text x="17" y="33" font-size="24" font-weight="650" fill="white" text-anchor="start">review</text>
+<text x="13" y="79" font-size="14" font-weight="700" fill="#6b428a" text-anchor="start">PK</text>
+<text x="60" y="79" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">id</text>
+<text x="337" y="79" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<rect x="1" y="88" width="350" height="32" fill="#f3f7fa"/>
+<text x="13" y="111" font-size="14" font-weight="700" fill="#6b428a" text-anchor="start">FK U</text>
+<text x="60" y="111" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">submission_id</text>
+<text x="337" y="111" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<text x="13" y="143" font-size="14" font-weight="700" fill="#6b428a" text-anchor="start">FK</text>
+<text x="60" y="143" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">instructor_id</text>
+<text x="337" y="143" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<rect x="1" y="152" width="350" height="32" fill="#f3f7fa"/>
+<text x="13" y="175" font-size="14" font-weight="700" fill="#6b428a" text-anchor="start"></text>
+<text x="60" y="175" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">reviewed_at</text>
+<text x="337" y="175" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">timestamptz</text>
+<text x="13" y="207" font-size="14" font-weight="700" fill="#6b428a" text-anchor="start"></text>
+<text x="60" y="207" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">decision</text>
+<text x="337" y="207" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">text</text>
+<rect x="1" y="216" width="350" height="32" fill="#f3f7fa"/>
+<text x="13" y="239" font-size="14" font-weight="700" fill="#6b428a" text-anchor="start"></text>
+<text x="60" y="239" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">score</text>
+<text x="337" y="239" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<text x="13" y="271" font-size="14" font-weight="700" fill="#6b428a" text-anchor="start"></text>
+<text x="60" y="271" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">feedback</text>
+<text x="337" y="271" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">text</text>
+</g>
+<g id="lesson_progress" transform="translate(1410 490)"><rect width="352" height="268" rx="10" stroke="#c6d4e0" stroke-width="1.5" fill="#fff"/><path d="M0 10Q0 0 10 0H342Q352 0 352 10V50H0Z" fill="#086e65"/>
+<text x="17" y="33" font-size="24" font-weight="650" fill="white" text-anchor="start">lesson_progress</text>
+<text x="13" y="79" font-size="14" font-weight="700" fill="#086e65" text-anchor="start">PK</text>
+<text x="60" y="79" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">id</text>
+<text x="337" y="79" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<rect x="1" y="88" width="350" height="32" fill="#f3f7fa"/>
+<text x="13" y="111" font-size="14" font-weight="700" fill="#086e65" text-anchor="start">FK</text>
+<text x="60" y="111" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">enrollment_id</text>
+<text x="337" y="111" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<text x="13" y="143" font-size="14" font-weight="700" fill="#086e65" text-anchor="start">FK</text>
+<text x="60" y="143" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">lesson_id</text>
+<text x="337" y="143" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<rect x="1" y="152" width="350" height="32" fill="#f3f7fa"/>
+<text x="13" y="175" font-size="14" font-weight="700" fill="#086e65" text-anchor="start"></text>
+<text x="60" y="175" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">percent</text>
+<text x="337" y="175" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">integer</text>
+<text x="13" y="207" font-size="14" font-weight="700" fill="#086e65" text-anchor="start"></text>
+<text x="60" y="207" font-size="18" font-weight="500" fill="#112c46" text-anchor="start">recorded_at</text>
+<text x="337" y="207" font-size="16" font-weight="400" fill="#4d6379" text-anchor="end">timestamptz</text>
+<path d="M14 226H338" stroke="#ccdae4"/>
+<text x="13" y="253" font-size="14" font-weight="700" fill="#086e65" text-anchor="start">U</text>
+<text x="38" y="253" font-size="16" font-weight="500" fill="#086e65" text-anchor="start">enrollment_id, lesson_id</text>
+</g>
+<g stroke="#456581" stroke-width="2.5" fill="none" stroke-linejoin="round"><polyline points="412,215 510,215"/>
+<g transform="translate(412 215) rotate(0)"><path d="M10 -9V9 M17 -9V9"/></g>
+<g transform="translate(510 215) rotate(180)"><path d="M0 -10L19 0L0 10"/><circle cx="28" cy="0" r="6" fill="#f3f6fa"/></g>
+</g>
+<g stroke="#456581" stroke-width="2.5" fill="none" stroke-linejoin="round"><polyline points="862,215 960,215"/>
+<g transform="translate(862 215) rotate(0)"><path d="M10 -9V9 M17 -9V9"/></g>
+<g transform="translate(960 215) rotate(180)"><path d="M0 -10L19 0L0 10"/><circle cx="28" cy="0" r="6" fill="#f3f6fa"/></g>
+</g>
+<g stroke="#456581" stroke-width="2.5" fill="none" stroke-linejoin="round"><polyline points="1312,215 1410,215"/>
+<g transform="translate(1312 215) rotate(0)"><path d="M10 -9V9 M17 -9V9"/></g>
+<g transform="translate(1410 215) rotate(180)"><path d="M0 -10L19 0L0 10"/><circle cx="28" cy="0" r="6" fill="#f3f6fa"/></g>
+</g>
+<g stroke="#456581" stroke-width="2.5" fill="none" stroke-linejoin="round"><polyline points="230,292 230,490"/>
+<g transform="translate(230 292) rotate(90)"><path d="M10 -9V9 M17 -9V9"/></g>
+<g transform="translate(230 490) rotate(-90)"><path d="M0 -10L19 0L0 10"/><circle cx="28" cy="0" r="6" fill="#f3f6fa"/></g>
+</g>
+<g stroke="#456581" stroke-width="2.5" fill="none" stroke-linejoin="round"><polyline points="688,292 688,430 1110,430 1110,490"/>
+<g transform="translate(688 292) rotate(90)"><path d="M10 -9V9 M17 -9V9"/></g>
+<g transform="translate(1110 490) rotate(-90)"><path d="M0 -10L19 0L0 10"/><circle cx="28" cy="0" r="6" fill="#f3f6fa"/></g>
+</g>
+<g stroke="#456581" stroke-width="2.5" fill="none" stroke-linejoin="round"><polyline points="862,573 960,573"/>
+<g transform="translate(862 573) rotate(0)"><path d="M10 -9V9 M17 -9V9"/></g>
+<g transform="translate(960 573) rotate(180)"><path d="M0 -10L19 0L0 10"/><circle cx="28" cy="0" r="6" fill="#f3f6fa"/></g>
+</g>
+<g stroke="#456581" stroke-width="2.5" fill="none" stroke-linejoin="round"><polyline points="1312,573 1410,573"/>
+<g transform="translate(1312 573) rotate(0)"><path d="M10 -9V9 M17 -9V9"/></g>
+<g transform="translate(1410 573) rotate(180)"><path d="M0 -10L19 0L0 10"/><circle cx="28" cy="0" r="6" fill="#f3f6fa"/></g>
+</g>
+<g stroke="#456581" stroke-width="2.5" fill="none" stroke-linejoin="round"><polyline points="1585,398 1585,490"/>
+<g transform="translate(1585 398) rotate(90)"><path d="M10 -9V9 M17 -9V9"/></g>
+<g transform="translate(1585 490) rotate(-90)"><path d="M0 -10L19 0L0 10"/><circle cx="28" cy="0" r="6" fill="#f3f6fa"/></g>
+</g>
+<g stroke="#456581" stroke-width="2.5" fill="none" stroke-linejoin="round"><polyline points="1762,215 1816,215 1816,978 1762,978"/>
+<g transform="translate(1762 215) rotate(0)"><path d="M10 -9V9 M17 -9V9"/></g>
+<g transform="translate(1762 978) rotate(0)"><path d="M0 -10L19 0L0 10"/><circle cx="28" cy="0" r="6" fill="#f3f6fa"/></g>
+</g>
+<g stroke="#456581" stroke-width="2.5" fill="none" stroke-linejoin="round"><polyline points="1100,726 1100,808 686,808 686,882"/>
+<g transform="translate(1100 726) rotate(90)"><path d="M10 -9V9 M17 -9V9"/></g>
+<g transform="translate(686 882) rotate(-90)"><path d="M0 -10L19 0L0 10"/><circle cx="28" cy="0" r="6" fill="#f3f6fa"/></g>
+</g>
+<g stroke="#456581" stroke-width="2.5" fill="none" stroke-linejoin="round"><polyline points="1410,978 862,978"/>
+<g transform="translate(1410 978) rotate(180)"><path d="M10 -9V9 M17 -9V9"/></g>
+<g transform="translate(862 978) rotate(0)"><path d="M0 -10L19 0L0 10"/><circle cx="28" cy="0" r="6" fill="#f3f6fa"/></g>
+</g>
+<g stroke="#456581" stroke-width="2.5" fill="none" stroke-linejoin="round"><polyline points="510,978 230,978 230,780"/>
+<g transform="translate(510 978) rotate(180)"><path d="M10 -9V9 M17 -9V9"/></g>
+<g transform="translate(230 780) rotate(90)"><path d="M10 -9V9"/><circle cx="28" cy="0" r="6" fill="#f3f6fa"/></g>
+</g>
+<g transform="translate(0 145)">
+<text x="961" y="879" font-size="22" font-weight="650" fill="#1b3852" text-anchor="start">Условные обозначения</text>
+<text x="961" y="912" font-size="18" font-weight="400" fill="#182f48" text-anchor="start">PK   Первичный ключ</text>
+<text x="961" y="938" font-size="18" font-weight="400" fill="#182f48" text-anchor="start">FK   Внешний ключ</text>
+<text x="961" y="964" font-size="18" font-weight="400" fill="#182f48" text-anchor="start">U     Уникальное поле или группа полей</text>
+</g><g transform="translate(0 122)">
+<g stroke="#456581" stroke-width="2.5" fill="none" stroke-linejoin="round"><polyline points="971,1033 1094,1033"/>
+<g transform="translate(971 1033) rotate(0)"><path d="M10 -9V9 M17 -9V9"/></g>
+<g transform="translate(1094 1033) rotate(180)"><path d="M0 -10L19 0L0 10"/><circle cx="28" cy="0" r="6" fill="#f3f6fa"/></g>
+</g>
+<text x="1120" y="1040" font-size="18" font-weight="400" fill="#182f48" text-anchor="start">Один к нулю или многим</text>
+<g stroke="#456581" stroke-width="2.5" fill="none" stroke-linejoin="round"><polyline points="971,1080 1094,1080"/>
+<g transform="translate(971 1080) rotate(0)"><path d="M10 -9V9 M17 -9V9"/></g>
+<g transform="translate(1094 1080) rotate(180)"><path d="M10 -9V9"/><circle cx="28" cy="0" r="6" fill="#f3f6fa"/></g>
+</g>
+<text x="1120" y="1087" font-size="18" font-weight="400" fill="#182f48" text-anchor="start">Один к нулю или одному</text>
+</g></g></svg>

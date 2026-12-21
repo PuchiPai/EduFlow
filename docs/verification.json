@@ -1,0 +1,42 @@
+{
+  "EduInstructor": {
+    "rows": 100,
+    "pointers": 0
+  },
+  "EduStudent": {
+    "rows": 120,
+    "pointers": 0
+  },
+  "EduCourse": {
+    "rows": 100,
+    "pointers": 100
+  },
+  "EduModule": {
+    "rows": 140,
+    "pointers": 140
+  },
+  "EduLesson": {
+    "rows": 180,
+    "pointers": 180
+  },
+  "EduAssignment": {
+    "rows": 120,
+    "pointers": 120
+  },
+  "EduEnrollment": {
+    "rows": 180,
+    "pointers": 360
+  },
+  "EduSubmission": {
+    "rows": 175,
+    "pointers": 350
+  },
+  "EduReview": {
+    "rows": 135,
+    "pointers": 270
+  },
+  "EduLessonProgress": {
+    "rows": 188,
+    "pointers": 376
+  }
+}
