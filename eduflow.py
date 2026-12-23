@@ -61,7 +61,7 @@ def connect_back4app():
 
 def init_postgres(connection):
     with connection.transaction():
-        for filename in ("schema.sql", "seed.sql"):
+        for filename in ("schema.sql", "migrations/001_integrity.sql", "seed.sql"):
             connection.execute((ROOT / "sql" / filename).read_text(encoding="utf-8"))
     connection.execute("ANALYZE")
 

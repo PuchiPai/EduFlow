@@ -88,7 +88,10 @@ define("overdue", async params => {
     const submitted = new Set(submissions.map(row => key(row, "enrollment", "assignment")));
     const result = [];
     for (const enrollment of enrollments) {
-        const missing = assignments.filter(a => !submitted.has(JSON.stringify([enrollment.id, a.id]))).length;
+        const missing = assignments.filter(assignment =>
+            enrollment.get("enrolledAt") <= assignment.get("dueAt")
+            && !submitted.has(JSON.stringify([enrollment.id, assignment.id]))
+        ).length;
         if (missing > threshold) {
             const student = enrollment.get("student");
             result.push({
@@ -200,3 +203,231 @@ define("history", async params => {
         };
     });
 });
+
+// The PostgreSQL importer and the dashboard both pass through these hooks.
+const definitions = {
+    EduInstructor: { text: ["name", "email"], unique: [["email"]] },
+    EduStudent: { text: ["name", "email"], unique: [["email"]] },
+    EduCourse: { text: ["title"], refs: { instructor: "EduInstructor" } },
+    EduModule: {
+        text: ["title"], refs: { course: "EduCourse" }, unique: [["course", "position"]],
+    },
+    EduLesson: {
+        text: ["title"], refs: { module: "EduModule" }, unique: [["module", "position"]],
+    },
+    EduAssignment: { text: ["title"], date: "dueAt", refs: { lesson: "EduLesson" } },
+    EduEnrollment: {
+        date: "enrolledAt", refs: { course: "EduCourse", student: "EduStudent" },
+        unique: [["course", "student"]],
+    },
+    EduSubmission: {
+        text: ["answer"], date: "submittedAt",
+        refs: { enrollment: "EduEnrollment", assignment: "EduAssignment" },
+        unique: [["enrollment", "assignment", "attempt"]],
+    },
+    EduReview: {
+        text: ["feedback"], date: "reviewedAt",
+        refs: { instructor: "EduInstructor", submission: "EduSubmission" },
+        unique: [["submission"]],
+    },
+    EduLessonProgress: {
+        date: "recordedAt", refs: { enrollment: "EduEnrollment", lesson: "EduLesson" },
+        unique: [["enrollment", "lesson"]],
+    },
+};
+
+function requireValid(condition, message) {
+    if (!condition) {
+        throw new Parse.Error(142, message);
+    }
+}
+
+async function ensureUnique(row, fields) {
+    const query = new Parse.Query(row.className);
+    for (const field of fields) {
+        query.equalTo(field, row.get(field));
+    }
+    if (row.id) {
+        query.notEqualTo("objectId", row.id);
+    }
+    requireValid(!await query.first(master), "Duplicate " + fields.join(", "));
+}
+
+async function loadPointer(row, field, target, include) {
+    const pointer = row.get(field);
+    requireValid(pointer?.className === target && pointer.id, "Invalid " + field);
+    const query = new Parse.Query(target);
+    if (include) {
+        query.include(include);
+    }
+    return query.get(pointer.id, master);
+}
+
+function attemptAt(row, number) {
+    return new Parse.Query("EduSubmission")
+        .equalTo("enrollment", row.get("enrollment"))
+        .equalTo("assignment", row.get("assignment"))
+        .equalTo("attempt", number)
+        .first(master);
+}
+
+function reviewOf(submission) {
+    return new Parse.Query("EduReview").equalTo("submission", submission).first(master);
+}
+
+function checkReview(review, submission, course) {
+    requireValid(review.get("instructor").id === course.get("instructor").id, "Wrong instructor");
+    requireValid(review.get("reviewedAt") >= submission.get("submittedAt"), "Review before submission");
+}
+
+async function checkSuccessor(submission, review) {
+    const next = await attemptAt(submission, submission.get("attempt") + 1);
+    if (next) {
+        requireValid(review?.get("decision") === "revise" && review.get("reviewedAt") <= next.get("submittedAt"),
+            "Next attempt requires a prior revision request");
+    }
+}
+
+async function checkSubmission(row, original, refs) {
+    const course = refs.enrollment.get("course");
+    const lesson = refs.assignment.get("lesson");
+    requireValid(lesson.get("module").get("course").id === course.id, "Assignment outside enrolled course");
+    const attempt = integer(row.attributes, "attempt");
+    if (attempt > 1) {
+        const previous = await attemptAt(row, attempt - 1);
+        requireValid(previous && previous.id !== row.id, "Missing previous attempt");
+        const review = await reviewOf(previous);
+        requireValid(review?.get("decision") === "revise" && review.get("reviewedAt") <= row.get("submittedAt"),
+            "Expected a prior revision request");
+    }
+    if (original) {
+        if (key(original, "enrollment", "assignment") !== key(row, "enrollment", "assignment")
+            || original.get("attempt") !== attempt) {
+            await checkSuccessor(original, null);
+        }
+        const review = await reviewOf(original);
+        if (review) {
+            checkReview(review, row, course);
+        }
+    }
+}
+
+async function validateReview(row, original, submission) {
+    const decision = row.get("decision");
+    const score = row.get("score");
+    requireValid(row.get("feedback").trim().length > 0, "Empty feedback");
+    const accepted = decision === "accepted" && Number.isInteger(score) && score >= 0 && score <= 100;
+    requireValid(accepted || (decision === "revise" && score == null), "Invalid decision or score");
+    checkReview(row, submission, submission.get("enrollment").get("course"));
+    if (original && original.get("submission").id !== submission.id) {
+        const old = await loadPointer(original, "submission", "EduSubmission");
+        await checkSuccessor(old, null);
+    }
+    await checkSuccessor(submission, row);
+}
+
+async function ensureUnreferenced(row) {
+    for (const [name, definition] of Object.entries(definitions)) {
+        for (const [field, target] of Object.entries(definition.refs || {})) {
+            if (target === row.className) {
+                const child = await new Parse.Query(name).equalTo(field, row).first(master);
+                requireValid(!child, "Referenced by " + name);
+            }
+        }
+    }
+}
+
+const includePaths = {
+    EduAssignment: { lesson: "module" },
+    EduSubmission: { enrollment: "course", assignment: "lesson.module" },
+    EduReview: { submission: "enrollment.course" },
+    EduLessonProgress: { lesson: "module" },
+};
+
+// A change of course breaks all existing links to work on the old course.
+// Moving an assignment or lesson inside its own course is harmless.
+async function checkParentChange(row, original, refs) {
+    const changed = field => refs[field].id !== original.get(field).id;
+    if (row.className === "EduEnrollment" && changed("course")) {
+        await ensureUnreferenced(original);
+    }
+    if (row.className === "EduCourse" && changed("instructor")) {
+        const enrolled = new Parse.Query("EduEnrollment").equalTo("course", original);
+        const work = new Parse.Query("EduSubmission").matchesQuery("enrollment", enrolled);
+        const reviews = new Parse.Query("EduReview").matchesQuery("submission", work);
+        requireValid(!await reviews.first(master), "Course already has reviews");
+    }
+    if (row.className === "EduAssignment" && changed("lesson")) {
+        const oldLesson = await loadPointer(original, "lesson", "EduLesson", "module");
+        if (oldLesson.get("module").get("course").id !== refs.lesson.get("module").get("course").id) {
+            await ensureUnreferenced(original);
+        }
+    }
+    let lessons;
+    if (row.className === "EduModule" && changed("course")) {
+        lessons = new Parse.Query("EduLesson").equalTo("module", original);
+    }
+    if (row.className === "EduLesson" && changed("module")) {
+        const oldModule = await loadPointer(original, "module", "EduModule");
+        if (oldModule.get("course").id !== refs.module.get("course").id) {
+            lessons = new Parse.Query("EduLesson").equalTo("objectId", row.id);
+        }
+    }
+    if (lessons) {
+        const progress = new Parse.Query("EduLessonProgress").matchesQuery("lesson", lessons);
+        const tasks = new Parse.Query("EduAssignment").matchesQuery("lesson", lessons);
+        const work = new Parse.Query("EduSubmission").matchesQuery("assignment", tasks);
+        requireValid(!await progress.first(master) && !await work.first(master), "Course change breaks existing work");
+    }
+}
+
+async function validateSave({ object: row, original }) {
+    const name = row.className;
+    const definition = definitions[name];
+    integer(row.attributes, "sourceId");
+    for (const field of definition.text || []) {
+        requireValid(typeof row.get(field) === "string", "Missing " + field);
+    }
+    if (definition.date) {
+        const date = row.get(definition.date);
+        requireValid(date instanceof Date && Number.isFinite(date.getTime()), "Invalid " + definition.date);
+    }
+    if (name === "EduModule" || name === "EduLesson") {
+        integer(row.attributes, "position");
+    }
+    if (name === "EduLesson") {
+        requireValid(["video", "text", "quiz"].includes(row.get("kind")), "Invalid lesson kind");
+    }
+    const refs = {};
+    for (const [field, target] of Object.entries(definition.refs || {})) {
+        refs[field] = await loadPointer(row, field, target, includePaths[name]?.[field]);
+    }
+    await ensureUnique(row, ["sourceId"]);
+    for (const fields of definition.unique || []) {
+        await ensureUnique(row, fields);
+    }
+    if (name === "EduSubmission") {
+        await checkSubmission(row, original, refs);
+    } else if (name === "EduReview") {
+        await validateReview(row, original, refs.submission);
+    } else if (name === "EduLessonProgress") {
+        requireValid(integer(row.attributes, "percent", 0) <= 100, "Invalid progress");
+        requireValid(refs.lesson.get("module").get("course").id === refs.enrollment.get("course").id,
+            "Lesson outside enrolled course");
+    } else if (original) {
+        await checkParentChange(row, original, refs);
+    }
+}
+
+for (const name of Object.keys(definitions)) {
+    Parse.Cloud.beforeSave(name, validateSave);
+    Parse.Cloud.beforeDelete(name, async ({ object }) => {
+        await ensureUnreferenced(object);
+        if (name === "EduSubmission") {
+            await checkSuccessor(object, null);
+        } else if (name === "EduReview") {
+            const submission = await loadPointer(object, "submission", "EduSubmission");
+            await checkSuccessor(submission, null);
+        }
+    });
+}

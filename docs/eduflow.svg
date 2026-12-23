@@ -2,6 +2,16 @@
 <title id="title">EduFlow — ER-диаграмма PostgreSQL</title><desc id="description">Десять таблиц, двенадцать внешних ключей. У каждой попытки может быть одна рецензия. Остальные связи — один ко многим.</desc>
 <rect width="1872" height="1240" fill="#f3f6fa"/>
 <g font-family="Segoe UI, Arial, sans-serif">
+<text x="60" y="1040" font-size="22" font-weight="650" fill="#1b3852" text-anchor="start">Правила сдачи</text>
+<text x="60" y="1076" font-size="18" font-weight="400" fill="#182f48" text-anchor="start">Задание и урок входят в курс студента.</text>
+<text x="60" y="1106" font-size="18" font-weight="400" fill="#182f48" text-anchor="start">Работу проверяет преподаватель курса.</text>
+<text x="60" y="1136" font-size="18" font-weight="400" fill="#182f48" text-anchor="start">Сначала сдача, затем рецензия.</text>
+<text x="60" y="1166" font-size="18" font-weight="400" fill="#182f48" text-anchor="start">Попытка n + 1 возможна после решения</text>
+<text x="60" y="1196" font-size="18" font-weight="400" fill="#182f48" text-anchor="start">revise по попытке n.</text>
+<text x="1410" y="1124" font-size="22" font-weight="650" fill="#1b3852" text-anchor="start">Оценка и прогресс</text>
+<text x="1410" y="1154" font-size="18" font-weight="400" fill="#182f48" text-anchor="start">Прогресс — от 0 до 100%.</text>
+<text x="1410" y="1181" font-size="18" font-weight="400" fill="#182f48" text-anchor="start">accepted — от 0 до 100 баллов.</text>
+<text x="1410" y="1208" font-size="18" font-weight="400" fill="#182f48" text-anchor="start">revise — без оценки (NULL).</text>
 <text x="60" y="64" font-size="40" font-weight="700" fill="#112e48" text-anchor="start">EduFlow</text>
 <text x="253" y="63" font-size="30" font-weight="500" fill="#36516b" text-anchor="start">Связи таблиц PostgreSQL</text>
 <rect x="1118" y="45" width="15" height="15" rx="3" fill="#155481"/>

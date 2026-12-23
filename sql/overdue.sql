@@ -4,7 +4,8 @@ JOIN student AS s ON s.id = e.student_id
 JOIN module AS m ON m.course_id = e.course_id
 JOIN lesson AS l ON l.module_id = m.id
 JOIN assignment AS a ON a.lesson_id = l.id
-WHERE e.course_id = %(course_id)s AND a.due_at < %(as_of)s
+WHERE e.course_id = %(course_id)s
+  AND e.enrolled_at <= a.due_at AND a.due_at < %(as_of)s
   AND NOT EXISTS (
     SELECT 1 FROM submission AS sub
     WHERE sub.enrollment_id = e.id AND sub.assignment_id = a.id

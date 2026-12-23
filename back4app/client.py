@@ -32,7 +32,8 @@ class ParseClient:
                 return json.load(response)
         except HTTPError as error:
             try:
-                payload = json.load(error)
+                with error:
+                    payload = json.load(error)
             except ValueError:
                 payload = {}
             raise ParseError(error.code, payload.get("code"), payload.get("error", error.reason)) from None

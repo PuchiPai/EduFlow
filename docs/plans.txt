@@ -1,0 +1,202 @@
+=== overdue ===
+Sort  (cost=21.49..21.50 rows=1 width=21) (actual time=0.172..0.173 rows=15 loops=1)
+  Sort Key: ((count(*))::integer) DESC, s.id
+  Sort Method: quicksort  Memory: 25kB
+  Buffers: shared hit=241 read=1
+  ->  GroupAggregate  (cost=21.42..21.48 rows=1 width=21) (actual time=0.161..0.166 rows=15 loops=1)
+        Group Key: s.id
+        Filter: (count(*) > '2'::smallint)
+        Buffers: shared hit=241 read=1
+        ->  Sort  (cost=21.42..21.43 rows=3 width=17) (actual time=0.157..0.159 rows=47 loops=1)
+              Sort Key: s.id
+              Sort Method: quicksort  Memory: 26kB
+              Buffers: shared hit=241 read=1
+              ->  Nested Loop  (cost=3.22..21.40 rows=3 width=17) (actual time=0.074..0.151 rows=47 loops=1)
+                    Buffers: shared hit=241 read=1
+                    ->  Nested Loop Anti Join  (cost=3.08..17.90 rows=3 width=4) (actual time=0.069..0.126 rows=47 loops=1)
+                          Join Filter: (sub.enrollment_id = e.id)
+                          Rows Removed by Join Filter: 172
+                          Buffers: shared hit=147 read=1
+                          ->  Nested Loop  (cost=2.93..13.09 rows=14 width=12) (actual time=0.037..0.071 rows=64 loops=1)
+                                Join Filter: (e.enrolled_at <= a.due_at)
+                                Buffers: shared hit=17 read=1
+                                ->  Seq Scan on enrollment e  (cost=0.00..4.25 rows=16 width=20) (actual time=0.009..0.016 rows=16 loops=1)
+                                      Filter: (course_id = '1'::smallint)
+                                      Rows Removed by Filter: 164
+                                      Buffers: shared hit=1 read=1
+                                ->  Materialize  (cost=2.93..8.13 rows=3 width=16) (actual time=0.002..0.003 rows=4 loops=16)
+                                      Buffers: shared hit=16
+                                      ->  Nested Loop  (cost=2.93..8.12 rows=3 width=16) (actual time=0.025..0.044 rows=4 loops=1)
+                                            Buffers: shared hit=16
+                                            ->  Hash Join  (cost=2.79..7.07 rows=4 width=8) (actual time=0.020..0.033 rows=9 loops=1)
+                                                  Hash Cond: (l.module_id = m.id)
+                                                  Buffers: shared hit=3
+                                                  ->  Seq Scan on lesson l  (cost=0.00..3.80 rows=180 width=8) (actual time=0.003..0.009 rows=180 loops=1)
+                                                        Buffers: shared hit=2
+                                                  ->  Hash  (cost=2.75..2.75 rows=3 width=8) (actual time=0.010..0.010 rows=3 loops=1)
+                                                        Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                                        Buffers: shared hit=1
+                                                        ->  Seq Scan on module m  (cost=0.00..2.75 rows=3 width=8) (actual time=0.003..0.007 rows=3 loops=1)
+                                                              Filter: (course_id = '1'::smallint)
+                                                              Rows Removed by Filter: 137
+                                                              Buffers: shared hit=1
+                                            ->  Index Scan using assignment_lesson_idx on assignment a  (cost=0.14..0.25 rows=1 width=16) (actual time=0.001..0.001 rows=0 loops=9)
+                                                  Index Cond: ((lesson_id = l.id) AND (due_at < '2026-03-01 00:00:00+00'::timestamp with time zone))
+                                                  Buffers: shared hit=13
+                          ->  Index Scan using submission_assignment_idx on submission sub  (cost=0.14..0.32 rows=2 width=8) (actual time=0.000..0.001 rows=3 loops=64)
+                                Index Cond: (assignment_id = a.id)
+                                Filter: (submitted_at <= '2026-03-01 00:00:00+00'::timestamp with time zone)
+                                Buffers: shared hit=130
+                    ->  Index Scan using student_pkey on student s  (cost=0.14..1.16 rows=1 width=17) (actual time=0.000..0.000 rows=1 loops=47)
+                          Index Cond: (id = e.student_id)
+                          Buffers: shared hit=94
+Planning:
+  Buffers: shared hit=115 read=37
+Planning Time: 1.886 ms
+Execution Time: 0.228 ms
+
+=== progress ===
+Sort  (cost=13.18..13.19 rows=3 width=33) (actual time=0.061..0.062 rows=3 loops=1)
+  Sort Key: m."position", m.id
+  Sort Method: quicksort  Memory: 25kB
+  Buffers: shared hit=20
+  ->  GroupAggregate  (cost=13.03..13.15 rows=3 width=33) (actual time=0.057..0.059 rows=3 loops=1)
+        Group Key: m.id
+        Buffers: shared hit=20
+        ->  Sort  (cost=13.03..13.04 rows=4 width=29) (actual time=0.053..0.054 rows=9 loops=1)
+              Sort Key: m.id
+              Sort Method: quicksort  Memory: 25kB
+              Buffers: shared hit=20
+              ->  Nested Loop Left Join  (cost=2.93..12.99 rows=4 width=29) (actual time=0.025..0.050 rows=9 loops=1)
+                    Join Filter: (p.enrollment_id = e.id)
+                    Rows Removed by Join Filter: 2
+                    Buffers: shared hit=20
+                    ->  Nested Loop  (cost=2.79..11.81 rows=4 width=29) (actual time=0.021..0.041 rows=9 loops=1)
+                          Buffers: shared hit=5
+                          ->  Seq Scan on enrollment e  (cost=0.00..4.70 rows=1 width=8) (actual time=0.005..0.010 rows=1 loops=1)
+                                Filter: ((course_id = '1'::smallint) AND (student_id = '1'::smallint))
+                                Rows Removed by Filter: 179
+                                Buffers: shared hit=2
+                          ->  Hash Right Join  (cost=2.79..7.07 rows=4 width=29) (actual time=0.015..0.029 rows=9 loops=1)
+                                Hash Cond: (l.module_id = m.id)
+                                Buffers: shared hit=3
+                                ->  Seq Scan on lesson l  (cost=0.00..3.80 rows=180 width=8) (actual time=0.002..0.008 rows=180 loops=1)
+                                      Buffers: shared hit=2
+                                ->  Hash  (cost=2.75..2.75 rows=3 width=25) (actual time=0.010..0.010 rows=3 loops=1)
+                                      Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                      Buffers: shared hit=1
+                                      ->  Seq Scan on module m  (cost=0.00..2.75 rows=3 width=25) (actual time=0.003..0.006 rows=3 loops=1)
+                                            Filter: (course_id = '1'::smallint)
+                                            Rows Removed by Filter: 137
+                                            Buffers: shared hit=1
+                    ->  Index Scan using progress_lesson_idx on lesson_progress p  (cost=0.14..0.27 rows=2 width=12) (actual time=0.001..0.001 rows=1 loops=9)
+                          Index Cond: (lesson_id = l.id)
+                          Buffers: shared hit=15
+Planning:
+  Buffers: shared hit=20 read=8
+Planning Time: 0.337 ms
+Execution Time: 0.089 ms
+
+=== queue ===
+Sort  (cost=16.10..16.10 rows=1 width=54) (actual time=0.107..0.108 rows=6 loops=1)
+  Sort Key: latest.submitted_at, latest.id
+  Sort Method: quicksort  Memory: 25kB
+  Buffers: shared hit=39 read=6
+  ->  Nested Loop  (cost=9.90..16.09 rows=1 width=54) (actual time=0.075..0.086 rows=6 loops=1)
+        Buffers: shared hit=39 read=3
+        ->  Nested Loop  (cost=9.76..14.91 rows=1 width=37) (actual time=0.069..0.076 rows=6 loops=1)
+              Buffers: shared hit=28 read=2
+              ->  Nested Loop  (cost=9.62..14.66 rows=1 width=24) (actual time=0.066..0.071 rows=6 loops=1)
+                    Buffers: shared hit=16 read=2
+                    ->  Hash Right Join  (cost=9.47..13.49 rows=1 width=24) (actual time=0.062..0.064 rows=6 loops=1)
+                          Hash Cond: (r.submission_id = latest.id)
+                          Filter: (r.id IS NULL)
+                          Rows Removed by Filter: 11
+                          Buffers: shared hit=4 read=2
+                          ->  Seq Scan on review r  (cost=0.00..3.35 rows=135 width=8) (actual time=0.006..0.012 rows=135 loops=1)
+                                Buffers: shared read=2
+                          ->  Hash  (cost=9.27..9.27 rows=16 width=24) (actual time=0.043..0.043 rows=17 loops=1)
+                                Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                Buffers: shared hit=4
+                                ->  Subquery Scan on latest  (cost=8.99..9.27 rows=16 width=24) (actual time=0.037..0.041 rows=17 loops=1)
+                                      Buffers: shared hit=4
+                                      ->  Unique  (cost=8.99..9.11 rows=16 width=24) (actual time=0.036..0.039 rows=17 loops=1)
+                                            Buffers: shared hit=4
+                                            ->  Sort  (cost=8.99..9.03 rows=16 width=24) (actual time=0.036..0.037 rows=21 loops=1)
+                                                  Sort Key: sub.enrollment_id, sub.assignment_id, sub.attempt DESC
+                                                  Sort Method: quicksort  Memory: 25kB
+                                                  Buffers: shared hit=4
+                                                  ->  Hash Join  (cost=4.45..8.67 rows=16 width=24) (actual time=0.018..0.032 rows=21 loops=1)
+                                                        Hash Cond: (sub.enrollment_id = e_1.id)
+                                                        Buffers: shared hit=4
+                                                        ->  Seq Scan on submission sub  (cost=0.00..3.75 rows=175 width=24) (actual time=0.005..0.010 rows=175 loops=1)
+                                                              Buffers: shared hit=2
+                                                        ->  Hash  (cost=4.25..4.25 rows=16 width=4) (actual time=0.010..0.010 rows=16 loops=1)
+                                                              Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                                              Buffers: shared hit=2
+                                                              ->  Seq Scan on enrollment e_1  (cost=0.00..4.25 rows=16 width=4) (actual time=0.003..0.007 rows=16 loops=1)
+                                                                    Filter: (course_id = '1'::smallint)
+                                                                    Rows Removed by Filter: 164
+                                                                    Buffers: shared hit=2
+                    ->  Index Scan using enrollment_pkey on enrollment e  (cost=0.14..1.16 rows=1 width=8) (actual time=0.001..0.001 rows=1 loops=6)
+                          Index Cond: (id = latest.enrollment_id)
+                          Buffers: shared hit=12
+              ->  Index Scan using student_pkey on student s  (cost=0.14..0.25 rows=1 width=17) (actual time=0.001..0.001 rows=1 loops=6)
+                    Index Cond: (id = e.student_id)
+                    Buffers: shared hit=12
+        ->  Index Scan using assignment_pkey on assignment a  (cost=0.14..1.16 rows=1 width=21) (actual time=0.001..0.001 rows=1 loops=6)
+              Index Cond: (id = latest.assignment_id)
+              Buffers: shared hit=11 read=1
+Planning:
+  Buffers: shared hit=16 read=2
+Planning Time: 0.292 ms
+Execution Time: 0.145 ms
+
+=== history ===
+Sort  (cost=13.11..13.12 rows=1 width=73) (actual time=0.072..0.073 rows=2 loops=1)
+  Sort Key: sub.attempt
+  Sort Method: quicksort  Memory: 25kB
+  Buffers: shared hit=55
+  ->  Nested Loop Left Join  (cost=7.53..13.10 rows=1 width=73) (actual time=0.055..0.070 rows=2 loops=1)
+        Buffers: shared hit=55
+        ->  Nested Loop  (cost=7.39..12.04 rows=1 width=16) (actual time=0.051..0.065 rows=2 loops=1)
+              Buffers: shared hit=51
+              ->  Nested Loop  (cost=7.25..11.68 rows=1 width=24) (actual time=0.041..0.053 rows=18 loops=1)
+                    Buffers: shared hit=23
+                    ->  Hash Join  (cost=7.10..11.39 rows=1 width=24) (actual time=0.036..0.042 rows=6 loops=1)
+                          Hash Cond: (sub.enrollment_id = e.id)
+                          Buffers: shared hit=5
+                          ->  Seq Scan on submission sub  (cost=0.00..4.19 rows=18 width=24) (actual time=0.007..0.012 rows=18 loops=1)
+                                Filter: (assignment_id = '1'::smallint)
+                                Rows Removed by Filter: 157
+                                Buffers: shared hit=2
+                          ->  Hash  (cost=7.06..7.06 rows=3 width=8) (actual time=0.026..0.026 rows=5 loops=1)
+                                Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                Buffers: shared hit=3
+                                ->  Hash Join  (cost=4.28..7.06 rows=3 width=8) (actual time=0.016..0.025 rows=5 loops=1)
+                                      Hash Cond: (m.course_id = e.course_id)
+                                      Buffers: shared hit=3
+                                      ->  Seq Scan on module m  (cost=0.00..2.40 rows=140 width=8) (actual time=0.003..0.007 rows=140 loops=1)
+                                            Buffers: shared hit=1
+                                      ->  Hash  (cost=4.25..4.25 rows=2 width=8) (actual time=0.009..0.009 rows=2 loops=1)
+                                            Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                            Buffers: shared hit=2
+                                            ->  Seq Scan on enrollment e  (cost=0.00..4.25 rows=2 width=8) (actual time=0.003..0.007 rows=2 loops=1)
+                                                  Filter: (student_id = '1'::smallint)
+                                                  Rows Removed by Filter: 178
+                                                  Buffers: shared hit=2
+                    ->  Index Scan using lesson_module_id_position_key on lesson l  (cost=0.14..0.28 rows=1 width=8) (actual time=0.001..0.002 rows=3 loops=6)
+                          Index Cond: (module_id = m.id)
+                          Buffers: shared hit=18
+              ->  Index Scan using assignment_lesson_idx on assignment a  (cost=0.14..0.25 rows=1 width=8) (actual time=0.000..0.000 rows=0 loops=18)
+                    Index Cond: (lesson_id = l.id)
+                    Filter: (id = '1'::smallint)
+                    Rows Removed by Filter: 0
+                    Buffers: shared hit=28
+        ->  Index Scan using review_submission_id_key on review r  (cost=0.14..1.05 rows=1 width=61) (actual time=0.002..0.002 rows=1 loops=2)
+              Index Cond: (submission_id = sub.id)
+              Buffers: shared hit=4
+Planning:
+  Buffers: shared hit=31 read=5
+Planning Time: 1.118 ms
+Execution Time: 0.097 ms

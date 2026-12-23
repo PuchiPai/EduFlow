@@ -14,57 +14,57 @@
       "operation": "overdue",
       "backend": "postgres",
       "rows": 15,
-      "median_ms": 1.031,
-      "p95_ms": 2.683
+      "median_ms": 1.032,
+      "p95_ms": 2.888
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "rows": 15,
-      "median_ms": 1275.343,
-      "p95_ms": 1677.017
+      "median_ms": 630.766,
+      "p95_ms": 853.831
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "rows": 3,
-      "median_ms": 0.748,
-      "p95_ms": 1.72
+      "median_ms": 0.921,
+      "p95_ms": 2.084
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "rows": 3,
-      "median_ms": 1267.194,
-      "p95_ms": 1695.278
+      "median_ms": 622.711,
+      "p95_ms": 757.933
     },
     {
       "operation": "queue",
       "backend": "postgres",
       "rows": 6,
-      "median_ms": 0.848,
-      "p95_ms": 1.955
+      "median_ms": 0.96,
+      "p95_ms": 2.091
     },
     {
       "operation": "queue",
       "backend": "back4app",
       "rows": 6,
-      "median_ms": 1262.725,
-      "p95_ms": 2157.98
+      "median_ms": 647.155,
+      "p95_ms": 741.6
     },
     {
       "operation": "history",
       "backend": "postgres",
       "rows": 2,
-      "median_ms": 0.745,
-      "p95_ms": 2.144
+      "median_ms": 0.846,
+      "p95_ms": 2.445
     },
     {
       "operation": "history",
       "backend": "back4app",
       "rows": 2,
-      "median_ms": 1276.461,
-      "p95_ms": 1591.821
+      "median_ms": 658.215,
+      "p95_ms": 855.572
     }
   ],
   "measurements": [
@@ -72,1681 +72,1683 @@
       "operation": "overdue",
       "backend": "back4app",
       "trial": 1,
-      "ms": 1352.6038,
+      "ms": 700.8634,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 1,
-      "ms": 2.2611,
+      "ms": 1.5893,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 2,
-      "ms": 1.854,
+      "ms": 1.1586,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 2,
-      "ms": 1321.6772,
+      "ms": 613.3172,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 3,
-      "ms": 1265.6026,
+      "ms": 611.271,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 3,
-      "ms": 3.2459,
+      "ms": 3.5347,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 4,
-      "ms": 1.7886,
+      "ms": 1.9465,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 4,
-      "ms": 1218.3418,
+      "ms": 668.1765,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 5,
-      "ms": 1485.302,
+      "ms": 603.4621,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 5,
-      "ms": 2.2552,
+      "ms": 2.2069,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 6,
-      "ms": 2.0719,
+      "ms": 1.9821,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 6,
-      "ms": 1433.9858,
+      "ms": 695.8658,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 7,
-      "ms": 1239.0169,
+      "ms": 655.8761,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 7,
-      "ms": 2.683,
+      "ms": 2.888,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 8,
-      "ms": 1.4444,
+      "ms": 2.0971,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 8,
-      "ms": 1241.6829,
+      "ms": 625.2514,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 9,
-      "ms": 1246.4802,
+      "ms": 658.5563,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 9,
-      "ms": 1.6189,
+      "ms": 1.2166,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 10,
-      "ms": 0.5163,
+      "ms": 0.6784,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 10,
-      "ms": 1347.1519,
+      "ms": 622.481,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 11,
-      "ms": 1276.0071,
+      "ms": 636.2815,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 11,
-      "ms": 1.1416,
+      "ms": 1.1563,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 12,
-      "ms": 0.7034,
+      "ms": 0.5462,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 12,
-      "ms": 2043.1522,
+      "ms": 617.5973,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 13,
-      "ms": 1249.0129,
+      "ms": 620.2223,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 13,
-      "ms": 1.2121,
+      "ms": 1.0179,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 14,
-      "ms": 0.6564,
+      "ms": 0.9276,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 14,
-      "ms": 1324.8123,
+      "ms": 647.6167,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 15,
-      "ms": 1312.3181,
+      "ms": 734.3158,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 15,
-      "ms": 1.0471,
+      "ms": 1.3875,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 16,
-      "ms": 0.5023,
+      "ms": 0.7406,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 16,
-      "ms": 1216.4351,
+      "ms": 619.3534,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 17,
-      "ms": 1677.0172,
+      "ms": 651.4005,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 17,
-      "ms": 0.9012,
+      "ms": 1.0612,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 18,
-      "ms": 0.582,
+      "ms": 0.6871,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 18,
-      "ms": 1274.6794,
+      "ms": 608.9894,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 19,
-      "ms": 1479.1101,
+      "ms": 623.3282,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 19,
-      "ms": 0.8731,
+      "ms": 0.9425,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 20,
-      "ms": 0.5306,
+      "ms": 0.6852,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 20,
-      "ms": 1228.4579,
+      "ms": 621.3349,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 21,
-      "ms": 1255.654,
+      "ms": 1293.0945,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 21,
-      "ms": 1.3326,
+      "ms": 1.1623,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 22,
-      "ms": 0.4435,
+      "ms": 0.5828,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 22,
-      "ms": 1296.2243,
+      "ms": 660.2389,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 23,
-      "ms": 1333.6485,
+      "ms": 642.1181,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 23,
-      "ms": 1.0253,
+      "ms": 1.2763,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 24,
-      "ms": 0.7439,
+      "ms": 0.6518,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 24,
-      "ms": 1292.5866,
+      "ms": 615.45,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 25,
-      "ms": 1270.2786,
+      "ms": 814.4707,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 25,
-      "ms": 1.414,
+      "ms": 0.8523,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 26,
-      "ms": 0.582,
+      "ms": 0.6485,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 26,
-      "ms": 1346.2457,
+      "ms": 853.8309,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 27,
-      "ms": 1252.3674,
+      "ms": 618.3892,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 27,
-      "ms": 0.9003,
+      "ms": 1.0462,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 28,
-      "ms": 0.5362,
+      "ms": 0.7742,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 28,
-      "ms": 1175.0585,
+      "ms": 660.4916,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 29,
-      "ms": 1190.5411,
+      "ms": 579.9455,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 29,
-      "ms": 1.037,
+      "ms": 0.9155,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "postgres",
       "trial": 30,
-      "ms": 0.8735,
+      "ms": 0.6103,
       "rows": 15
     },
     {
       "operation": "overdue",
       "backend": "back4app",
       "trial": 30,
-      "ms": 1222.6978,
+      "ms": 617.1957,
       "rows": 15
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 1,
-      "ms": 1540.3422,
+      "ms": 667.2356,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 1,
-      "ms": 1.7199,
+      "ms": 2.0836,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 2,
-      "ms": 0.9373,
+      "ms": 1.5057,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 2,
-      "ms": 1220.8162,
+      "ms": 584.7239,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 3,
-      "ms": 1255.2655,
+      "ms": 633.1328,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 3,
-      "ms": 2.1181,
+      "ms": 2.3027,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 4,
-      "ms": 0.7651,
+      "ms": 1.0423,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 4,
-      "ms": 1205.8245,
+      "ms": 663.7993,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 5,
-      "ms": 1326.2503,
+      "ms": 644.2979,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 5,
-      "ms": 1.6495,
+      "ms": 1.4266,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 6,
-      "ms": 0.8204,
+      "ms": 0.8993,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 6,
-      "ms": 1199.1564,
+      "ms": 607.2161,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 7,
-      "ms": 1172.7435,
+      "ms": 608.3341,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 7,
-      "ms": 1.2663,
+      "ms": 1.5503,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 8,
-      "ms": 0.7448,
+      "ms": 0.8177,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 8,
-      "ms": 1209.0362,
+      "ms": 765.177,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 9,
-      "ms": 1183.5969,
+      "ms": 652.6201,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 9,
-      "ms": 0.7519,
+      "ms": 1.0886,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 10,
-      "ms": 0.369,
+      "ms": 0.619,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 10,
-      "ms": 1774.4989,
+      "ms": 607.4219,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 11,
-      "ms": 1442.3054,
+      "ms": 590.2571,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 11,
-      "ms": 1.0244,
+      "ms": 0.8587,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 12,
-      "ms": 0.4517,
+      "ms": 0.6137,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 12,
-      "ms": 1488.1221,
+      "ms": 583.1465,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 13,
-      "ms": 1695.2782,
+      "ms": 625.3723,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 13,
-      "ms": 1.3182,
+      "ms": 0.943,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 14,
-      "ms": 0.6593,
+      "ms": 0.6044,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 14,
-      "ms": 1257.7253,
+      "ms": 631.2927,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 15,
-      "ms": 1279.6208,
+      "ms": 625.9968,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 15,
-      "ms": 0.9553,
+      "ms": 0.7317,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 16,
-      "ms": 0.4803,
+      "ms": 0.5742,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 16,
-      "ms": 1285.9326,
+      "ms": 627.5169,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 17,
-      "ms": 1245.3923,
+      "ms": 592.7068,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 17,
-      "ms": 0.6618,
+      "ms": 1.5084,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 18,
-      "ms": 0.3921,
+      "ms": 0.5928,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 18,
-      "ms": 1656.3271,
+      "ms": 593.3007,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 19,
-      "ms": 1263.9812,
+      "ms": 611.241,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 19,
-      "ms": 0.8113,
+      "ms": 1.0199,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 20,
-      "ms": 0.4853,
+      "ms": 0.505,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 20,
-      "ms": 1283.4445,
+      "ms": 682.7901,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 21,
-      "ms": 1224.5428,
+      "ms": 617.3682,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 21,
-      "ms": 0.7664,
+      "ms": 1.2548,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 22,
-      "ms": 0.4638,
+      "ms": 0.5174,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 22,
-      "ms": 1218.7598,
+      "ms": 591.3773,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 23,
-      "ms": 1501.6117,
+      "ms": 757.9335,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 23,
-      "ms": 0.6933,
+      "ms": 1.0255,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 24,
-      "ms": 0.4483,
+      "ms": 0.5898,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 24,
-      "ms": 1270.4062,
+      "ms": 596.8486,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 25,
-      "ms": 1316.8993,
+      "ms": 647.742,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 25,
-      "ms": 0.7286,
+      "ms": 1.2115,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 26,
-      "ms": 0.4957,
+      "ms": 0.5573,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 26,
-      "ms": 1210.1921,
+      "ms": 602.1679,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 27,
-      "ms": 1488.1859,
+      "ms": 640.5636,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 27,
-      "ms": 0.8925,
+      "ms": 1.42,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 28,
-      "ms": 0.4362,
+      "ms": 0.6112,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 28,
-      "ms": 1284.5637,
+      "ms": 599.2488,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "back4app",
       "trial": 29,
-      "ms": 1187.8253,
+      "ms": 682.2504,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 29,
-      "ms": 1.0219,
+      "ms": 1.0961,
       "rows": 3
     },
     {
       "operation": "progress",
       "backend": "postgres",
       "trial": 30,
-      "ms": 0.5299,
-      "rows": 3
-    },
-    {
-      "operation": "progress",
-      "backend": "back4app",
-      "trial": 30,
-      "ms": 1231.6172,
-      "rows": 3
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 1,
-      "ms": 1209.2946,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 1,
-      "ms": 1.532,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 2,
-      "ms": 0.949,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 2,
-      "ms": 1247.9938,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 3,
-      "ms": 1962.0021,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 3,
-      "ms": 2.8137,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 4,
-      "ms": 1.0955,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 4,
-      "ms": 1445.1199,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 5,
-      "ms": 1591.0123,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 5,
-      "ms": 1.4607,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 6,
-      "ms": 1.4052,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 6,
-      "ms": 1294.9936,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 7,
-      "ms": 1733.2538,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 7,
-      "ms": 1.9553,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 8,
-      "ms": 1.1937,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 8,
-      "ms": 1285.7966,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 9,
-      "ms": 1335.707,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 9,
-      "ms": 0.8691,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 10,
-      "ms": 0.4241,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 10,
-      "ms": 1266.9761,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 11,
-      "ms": 1580.0757,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 11,
-      "ms": 1.5001,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 12,
-      "ms": 0.6463,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 12,
-      "ms": 1243.5718,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 13,
-      "ms": 1212.0993,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 13,
-      "ms": 0.7497,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 14,
-      "ms": 0.4482,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 14,
-      "ms": 1239.5272,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 15,
-      "ms": 2212.1935,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 15,
-      "ms": 0.8693,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 16,
-      "ms": 0.5147,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 16,
-      "ms": 1207.2203,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 17,
-      "ms": 1205.7286,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 17,
-      "ms": 0.8262,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 18,
-      "ms": 0.347,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 18,
-      "ms": 2157.9797,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 19,
-      "ms": 1231.804,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 19,
-      "ms": 0.9505,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 20,
-      "ms": 0.5565,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 20,
-      "ms": 1297.4908,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 21,
-      "ms": 1190.2723,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 21,
-      "ms": 0.8203,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 22,
-      "ms": 0.4384,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 22,
-      "ms": 1289.396,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "back4app",
-      "trial": 23,
-      "ms": 1233.2871,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 23,
-      "ms": 0.9069,
-      "rows": 6
-    },
-    {
-      "operation": "queue",
-      "backend": "postgres",
-      "trial": 24,
       "ms": 0.7239,
+      "rows": 3
+    },
+    {
+      "operation": "progress",
+      "backend": "back4app",
+      "trial": 30,
+      "ms": 620.0504,
+      "rows": 3
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 1,
+      "ms": 618.9707,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 1,
+      "ms": 1.5795,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 2,
+      "ms": 1.3605,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 2,
+      "ms": 621.5798,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 3,
+      "ms": 600.4416,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 3,
+      "ms": 2.4729,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 4,
+      "ms": 1.4352,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 4,
+      "ms": 670.0601,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 5,
+      "ms": 688.0624,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 5,
+      "ms": 2.0915,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 6,
+      "ms": 1.2097,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 6,
+      "ms": 637.6935,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 7,
+      "ms": 662.5595,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 7,
+      "ms": 1.9068,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 8,
+      "ms": 1.1147,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 8,
+      "ms": 657.8109,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 9,
+      "ms": 634.5828,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 9,
+      "ms": 1.1201,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 10,
+      "ms": 0.5445,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 10,
+      "ms": 702.5857,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 11,
+      "ms": 694.4445,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 11,
+      "ms": 1.0864,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 12,
+      "ms": 0.4804,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 12,
+      "ms": 625.263,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 13,
+      "ms": 628.7013,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 13,
+      "ms": 0.8988,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 14,
+      "ms": 0.526,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 14,
+      "ms": 603.2615,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 15,
+      "ms": 622.201,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 15,
+      "ms": 0.9192,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 16,
+      "ms": 0.4452,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 16,
+      "ms": 626.5282,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 17,
+      "ms": 649.6925,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 17,
+      "ms": 0.9456,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 18,
+      "ms": 0.4513,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 18,
+      "ms": 736.3667,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 19,
+      "ms": 821.4126,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 19,
+      "ms": 1.0878,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 20,
+      "ms": 0.5842,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 20,
+      "ms": 671.0281,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 21,
+      "ms": 644.6168,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 21,
+      "ms": 0.9736,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 22,
+      "ms": 0.5737,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 22,
+      "ms": 577.6007,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "back4app",
+      "trial": 23,
+      "ms": 741.5999,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 23,
+      "ms": 0.8809,
+      "rows": 6
+    },
+    {
+      "operation": "queue",
+      "backend": "postgres",
+      "trial": 24,
+      "ms": 0.5916,
       "rows": 6
     },
     {
       "operation": "queue",
       "backend": "back4app",
       "trial": 24,
-      "ms": 1167.958,
+      "ms": 685.3958,
       "rows": 6
     },
     {
       "operation": "queue",
       "backend": "back4app",
       "trial": 25,
-      "ms": 1529.4397,
+      "ms": 627.1677,
       "rows": 6
     },
     {
       "operation": "queue",
       "backend": "postgres",
       "trial": 25,
-      "ms": 0.9955,
+      "ms": 1.162,
       "rows": 6
     },
     {
       "operation": "queue",
       "backend": "postgres",
       "trial": 26,
-      "ms": 0.5535,
+      "ms": 0.5859,
       "rows": 6
     },
     {
       "operation": "queue",
       "backend": "back4app",
       "trial": 26,
-      "ms": 1228.578,
+      "ms": 614.9281,
       "rows": 6
     },
     {
       "operation": "queue",
       "backend": "back4app",
       "trial": 27,
-      "ms": 1214.1369,
+      "ms": 668.7019,
       "rows": 6
     },
     {
       "operation": "queue",
       "backend": "postgres",
       "trial": 27,
-      "ms": 0.7793,
+      "ms": 1.0605,
       "rows": 6
     },
     {
       "operation": "queue",
       "backend": "postgres",
       "trial": 28,
-      "ms": 0.3873,
+      "ms": 0.5566,
       "rows": 6
     },
     {
       "operation": "queue",
       "backend": "back4app",
       "trial": 28,
-      "ms": 1227.2069,
+      "ms": 620.9143,
       "rows": 6
     },
     {
       "operation": "queue",
       "backend": "back4app",
       "trial": 29,
-      "ms": 1258.4741,
+      "ms": 715.9906,
       "rows": 6
     },
     {
       "operation": "queue",
       "backend": "postgres",
       "trial": 29,
-      "ms": 1.0765,
+      "ms": 1.0136,
       "rows": 6
     },
     {
       "operation": "queue",
       "backend": "postgres",
       "trial": 30,
-      "ms": 0.702,
+      "ms": 0.4414,
       "rows": 6
     },
     {
       "operation": "queue",
       "backend": "back4app",
       "trial": 30,
-      "ms": 1269.6641,
+      "ms": 705.2417,
       "rows": 6
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 1,
-      "ms": 1276.9511,
+      "ms": 627.4678,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 1,
-      "ms": 1.9484,
+      "ms": 2.4448,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 2,
-      "ms": 1.4447,
+      "ms": 2.3574,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 2,
-      "ms": 1224.1424,
+      "ms": 637.5362,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 3,
-      "ms": 1201.541,
+      "ms": 808.8424,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 3,
-      "ms": 2.144,
+      "ms": 3.164,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 4,
-      "ms": 1.3261,
+      "ms": 1.6666,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 4,
-      "ms": 1306.2443,
+      "ms": 602.3116,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 5,
-      "ms": 1263.1646,
+      "ms": 602.1458,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 5,
-      "ms": 1.8679,
+      "ms": 1.6333,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 6,
-      "ms": 1.5286,
+      "ms": 1.671,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 6,
-      "ms": 1275.9715,
+      "ms": 593.1646,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 7,
-      "ms": 1300.2763,
+      "ms": 660.4459,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 7,
-      "ms": 2.1677,
+      "ms": 2.3933,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 8,
-      "ms": 1.6939,
+      "ms": 1.8763,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 8,
-      "ms": 1269.6284,
+      "ms": 610.1579,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 9,
-      "ms": 1260.268,
+      "ms": 599.011,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 9,
-      "ms": 1.0525,
+      "ms": 0.7664,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 10,
-      "ms": 0.7016,
+      "ms": 0.613,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 10,
-      "ms": 1253.116,
+      "ms": 662.6746,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 11,
-      "ms": 1591.8209,
+      "ms": 659.7091,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 11,
-      "ms": 0.9303,
+      "ms": 1.4192,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 12,
-      "ms": 0.3465,
+      "ms": 0.5427,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 12,
-      "ms": 1287.4738,
+      "ms": 724.7289,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 13,
-      "ms": 1257.7342,
+      "ms": 608.1585,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 13,
-      "ms": 0.9541,
+      "ms": 1.0756,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 14,
-      "ms": 0.3803,
+      "ms": 0.6499,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 14,
-      "ms": 1210.1495,
+      "ms": 600.5064,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 15,
-      "ms": 1201.3426,
+      "ms": 602.0985,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 15,
-      "ms": 0.9494,
+      "ms": 0.937,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 16,
-      "ms": 0.398,
+      "ms": 0.4618,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 16,
-      "ms": 1262.543,
+      "ms": 1555.2414,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 17,
-      "ms": 1299.0844,
+      "ms": 815.7194,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 17,
-      "ms": 0.9755,
+      "ms": 0.9174,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 18,
-      "ms": 0.65,
+      "ms": 0.4895,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 18,
-      "ms": 1377.9641,
+      "ms": 821.4226,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 19,
-      "ms": 3485.8266,
+      "ms": 703.7596,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 19,
-      "ms": 0.6899,
+      "ms": 1.1052,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 20,
-      "ms": 0.5321,
+      "ms": 0.6038,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 20,
-      "ms": 1521.8856,
+      "ms": 670.6398,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 21,
-      "ms": 1414.3474,
+      "ms": 855.5716,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 21,
-      "ms": 0.6607,
+      "ms": 0.7838,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 22,
-      "ms": 0.2819,
+      "ms": 0.4217,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 22,
-      "ms": 1202.6616,
+      "ms": 611.646,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 23,
-      "ms": 1350.4471,
+      "ms": 781.7472,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 23,
-      "ms": 0.7014,
+      "ms": 1.1824,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 24,
-      "ms": 0.4747,
+      "ms": 0.2307,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 24,
-      "ms": 1234.8101,
+      "ms": 622.1866,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 25,
-      "ms": 1206.0913,
+      "ms": 732.0242,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 25,
-      "ms": 0.9423,
+      "ms": 0.772,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 26,
-      "ms": 0.4887,
+      "ms": 0.4508,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 26,
-      "ms": 1290.3896,
+      "ms": 667.2459,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 27,
-      "ms": 1362.7255,
+      "ms": 656.7216,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 27,
-      "ms": 0.7476,
+      "ms": 0.8066,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 28,
-      "ms": 0.3405,
+      "ms": 0.4879,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 28,
-      "ms": 1264.8295,
+      "ms": 668.8894,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 29,
-      "ms": 1305.8681,
+      "ms": 638.3904,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 29,
-      "ms": 0.742,
+      "ms": 0.8855,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "postgres",
       "trial": 30,
-      "ms": 0.3267,
+      "ms": 0.3514,
       "rows": 2
     },
     {
       "operation": "history",
       "backend": "back4app",
       "trial": 30,
-      "ms": 1591.8177,
+      "ms": 653.7541,
       "rows": 2
     }
-  ]
+  ],
+  "started_at": "2026-12-21T10:07:59.798854+00:00",
+  "finished_at": "2026-12-21T10:09:27.922870+00:00"
 }
